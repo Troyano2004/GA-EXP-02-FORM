@@ -1,0 +1,35 @@
+HOJA DE CAMPO - Coevaluacion de exposiciones ISR-701
+
+Evaluador: Erwin Daniel Bueno Troya        Equipo del evaluador: ________
+Equipo evaluado: SLZ        Tema: Computacion paralela        Fecha: 03/12/2026
+Integrante: Zambrano
+Subtema: Riesgos de concurrencia
+Inicio: 13:55    Fin: 14:12    Duracion (min): 17    T asignado (min): ____
+
+Conceptos de la ficha explicados correctamente (D2):
+Si.
+
+Errores de la lista u otras imprecisiones (diapositiva o minuto):
+Ninguno anotado.
+
+Demostracion: que se ejecuto, en cuantos procesos o equipos, caso de fallo mostrado (D1, D3):
+Explico que pasa cuando los nodos no se unen, pero no hubo parte practica ejecutada.
+
+Comparacion: alternativas y criterios medibles; recomendacion y caso concreto (D3, D4):
+Mecanismo de RabbitMQ. RabbitMQ o Kafka.
+
+Comunicacion (D5):  (a) sin leer [x]  (b) tiempo T+-2 [ ]  (c) respuesta precisa [ ]
+                    (d) diapositivas legibles [ ]  (e) todos exponen [ ]
+
+Pregunta formulada y calidad de la respuesta:
+No anotada.
+
+Fuentes visibles en las diapositivas (D6):
+Si.
+
+        D1   D2   D3   D4   D5   D6   | Nota sugerida
+Peso    10   20   15   20   25   10   |
+Nivel   3    4    2    3    2    3    | 7.0
+
+Fortaleza: Expuso sin leer y comparo RabbitMQ con Kafka.
+Mejora: Falta la parte practica, por ejemplo ejecutar el caso de fallo.

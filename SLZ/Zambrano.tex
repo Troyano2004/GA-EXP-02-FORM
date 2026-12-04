@@ -1,0 +1,82 @@
+%============================================================
+% PLANTILLA -- INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex -> pdflatex
+% Instrucciones: copie el bloque "INFORME DE UN EQUIPO" una vez por cada
+% equipo observado (todos menos el suyo) y reemplace los textos entre [ ].
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\begin{document}
+
+\begin{center}
+	{\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+	{\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+	Evaluador: Erwin Daniel Bueno Troya \quad $\cdot$ \quad Equipo: SLZ (Computación paralela) \quad $\cdot$ \quad Fecha de la sesión: 03/12/2026
+\end{center}
+
+\section{Equipo SLZ --- Computación paralela}
+
+\textbf{Integrante evaluado:} Zambrano \quad \textbf{Subtema:} Riesgos de concurrencia
+
+\textbf{Hora de inicio:} 13:55 \quad \textbf{Hora de fin:} 14:12 \quad \textbf{Duración:} 17 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió riesgos de concurrencia, pero sin parte práctica ejecutada. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente los conceptos de la ficha. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & Explicó qué pasa cuando los nodos no se unen, pero no ejecutó nada. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Comparó RabbitMQ con Kafka como mecanismo, sin criterios medibles. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Expuso sin leer. No cumplió los demás indicadores. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Expuso sin leer y comparó RabbitMQ con Kafka.
+
+\textbf{Mejora:} Agregar la parte práctica, por ejemplo ejecutar el caso de fallo de los nodos.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/zambrano.jpeg}
+
+\section*{Declaración de uso de inteligencia artificial}
+
+No usé herramientas de inteligencia artificial.
+
+\end{document}

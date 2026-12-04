@@ -1,0 +1,35 @@
+HOJA DE CAMPO - Coevaluacion de exposiciones ISR-701
+
+Evaluador: Erwin Daniel Bueno Troya        Equipo del evaluador: ________
+Equipo evaluado: SLZ        Tema: Computacion paralela        Fecha: 03/12/2026
+Integrante: Loor Stefanny
+Subtema: PACELC (consistencia frente a latencia)
+Inicio: 13:26    Fin: 13:54    Duracion (min): 28    T asignado (min): ____
+
+Conceptos de la ficha explicados correctamente (D2):
+Si.
+
+Errores de la lista u otras imprecisiones (diapositiva o minuto):
+No.
+
+Demostracion: que se ejecuto, en cuantos procesos o equipos, caso de fallo mostrado (D1, D3):
+Monitor de analisis de asistencia, usando paralelismo.
+
+Comparacion: alternativas y criterios medibles; recomendacion y caso concreto (D3, D4):
+Alternativas: si hay particion / si no hay particion. Formas de procesar un pedido, comunicacion sincrona y asincrona, hilos, concurrencia y paralelismo.
+
+Comunicacion (D5):  (a) sin leer [x]  (b) tiempo T+-2 [x]  (c) respuesta precisa [x]
+                    (d) diapositivas legibles [x]  (e) todos exponen [x]
+
+Pregunta formulada y calidad de la respuesta:
+No anotada.
+
+Fuentes visibles en las diapositivas (D6):
+Si.
+
+        D1   D2   D3   D4   D5   D6   | Nota sugerida
+Peso    10   20   15   20   25   10   |
+Nivel   3    4    4    3    4    3    | 9.0
+
+Fortaleza: Demo del monitor de asistencia y comparacion clara de PACELC con y sin particion.
+Mejora: Agregar criterios medibles a la comparacion.
