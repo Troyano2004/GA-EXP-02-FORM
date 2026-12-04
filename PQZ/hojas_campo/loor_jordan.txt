@@ -1,0 +1,20 @@
+HOJA DE CAMPO - Aplicaciones Distribuidas (ISR-701)
+Evaluador: Erwin Daniel Bueno Troya
+Fecha: 26/11/2026
+
+Equipo: PQZ
+Tema: RPC, gRPC y RMI
+Inicio: 13:15   Fin: 13:48   (33 min)
+
+Integrante: Jordan Josue Loor Suarez
+
+Apuntes:
+- Cubre su parte de la guia
+- Expone caso practico: cliente y servidor gRPC en dos procesos, funciona
+- Comparacion RPC/gRPC/RMI solo en tabla, no prueban nada
+- Ejemplo aplicado al proyecto con gRPC, pero no con Java que es el proyecto de curso
+- Recomiendan gRPC para servicios internos, se contradicen con lo que dijeron antes de RMI
+- Al cambiar de expositor se pierde la coherencia
+- Fuentes en cada diapo, documentacion oficial de gRPC y Java RMI
+
+Nota tentativa: 8
