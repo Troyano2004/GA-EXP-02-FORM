@@ -1,0 +1,35 @@
+HOJA DE CAMPO - Coevaluacion de exposiciones ISR-701
+
+Evaluador: Erwin Daniel Bueno Troya        Equipo del evaluador: ________
+Equipo evaluado: ACMM        Tema: Cloud computing        Fecha: 03/12/2026
+Integrante: Apunte
+Subtema: Historia y conceptos de cloud computing
+Inicio: 12:37    Fin: 13:00    Duracion (min): 23    T asignado (min): ____
+
+Conceptos de la ficha explicados correctamente (D2):
+Si. Explico la historia y los conceptos de la ficha sin errores.
+
+Errores de la lista u otras imprecisiones (diapositiva o minuto):
+Ninguno anotado.
+
+Demostracion: que se ejecuto, en cuantos procesos o equipos, caso de fallo mostrado (D1, D3):
+Sistema de registro de eventos culturales (modulo de inscripcion del proyecto). Simulo 3 procesos y mostro caso de fallo: tumba las replicas y no se pierden datos.
+
+Comparacion: alternativas y criterios medibles; recomendacion y caso concreto (D3, D4):
+Lo aplico al proyecto del curso con el modulo de inscripcion.
+
+Comunicacion (D5):  (a) sin leer [x]  (b) tiempo T+-2 [x]  (c) respuesta precisa [x]
+                    (d) diapositivas legibles [x]  (e) todos exponen [x]
+
+Pregunta formulada y calidad de la respuesta:
+No anotada.
+
+Fuentes visibles en las diapositivas (D6):
+Si.
+
+        D1   D2   D3   D4   D5   D6   | Nota sugerida
+Peso    10   20   15   20   25   10   |
+Nivel   3    4    4    3    4    3    | 9.0
+
+Fortaleza: Demo aplicada al proyecto con 3 procesos y caso de fallo sin perdida de datos.
+Mejora: Mostrar una comparacion con criterios medibles frente a otra alternativa.

@@ -1,0 +1,35 @@
+HOJA DE CAMPO - Coevaluacion de exposiciones ISR-701
+
+Evaluador: Erwin Daniel Bueno Troya        Equipo del evaluador: ________
+Equipo evaluado: ACMM        Tema: Cloud computing        Fecha: 03/12/2026
+Integrante: Mendoza
+Subtema: Teorema CAP
+Inicio: 13:02    Fin: 13:12    Duracion (min): 10    T asignado (min): ____
+
+Conceptos de la ficha explicados correctamente (D2):
+Si.
+
+Errores de la lista u otras imprecisiones (diapositiva o minuto):
+Ninguno anotado.
+
+Demostracion: que se ejecuto, en cuantos procesos o equipos, caso de fallo mostrado (D1, D3):
+No hubo parte practica, solo explicacion teorica.
+
+Comparacion: alternativas y criterios medibles; recomendacion y caso concreto (D3, D4):
+Si dio la comparativa.
+
+Comunicacion (D5):  (a) sin leer [x]  (b) tiempo T+-2 [x]  (c) respuesta precisa [x]
+                    (d) diapositivas legibles [x]  (e) todos exponen [x]
+
+Pregunta formulada y calidad de la respuesta:
+No anotada.
+
+Fuentes visibles en las diapositivas (D6):
+Si.
+
+        D1   D2   D3   D4   D5   D6   | Nota sugerida
+Peso    10   20   15   20   25   10   |
+Nivel   2    3    2    2    4    3    | 7.0
+
+Fortaleza: Explico bien el teorema CAP y dio la comparativa.
+Mejora: Falta la parte practica, por ejemplo simular una particion.
