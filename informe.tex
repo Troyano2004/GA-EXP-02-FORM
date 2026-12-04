@@ -1,0 +1,578 @@
+%============================================================
+% PLANTILLA -- INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex -> pdflatex
+% Instrucciones: copie el bloque "INFORME DE UN EQUIPO" una vez por cada
+% equipo observado (todos menos el suyo) y reemplace los textos entre [ ].
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\begin{document}
+
+\begin{center}
+	{\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+	{\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+	Evaluador: Erwin Daniel Bueno Troya \quad $\cdot$ \quad Sesiones: 26/11/2026 y 03/12/2026
+\end{center}
+
+\tableofcontents
+\clearpage
+
+\section{Equipo BMRZ --- Servicios y microservicios}
+
+\textbf{Fecha de la sesión:} 26/11/2026
+
+\subsection{DARIEM ALBERTO BENITES PEREZ}
+
+
+\textbf{Hora de inicio:} 12:45 \quad \textbf{Hora de fin:} 13:10 \quad \textbf{Duración:} 25 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió los puntos de la ficha en su parte, pero el equipo no presentó el ejemplo aplicado al proyecto que pedía la guía. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Dominó los conceptos de servicio, microservicio, API gateway y descubrimiento de servicios, y los explicó sin leer las diapositivas. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 4 & Estuvo a cargo de la demostración y la explicó paso a paso mientras la ejecutaba. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendó microservicios para sistemas que crecen por módulos y habló del costo de operarlos. Faltó aterrizarlo en el proyecto del curso. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 4 & Buena voz, contacto con el público y buen manejo del tiempo. Respondió la pregunta del público con seguridad y con un ejemplo. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Fuentes visibles al final; un par de datos de la tabla comparativa no tenían fuente. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 4 + 20 \cdot 3 + 25 \cdot 4 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{360}{4} \times 0{,}1 = 9{,}0
+\]
+
+\textbf{Fortaleza:} Llevó la demostración y la explicó paso a paso sin leer las diapositivas, lo que hizo fácil seguirla.
+
+\textbf{Mejora:} Agregar un ejemplo aplicado al proyecto y citar la fuente de los datos de la tabla comparativa.
+
+\textbf{Hoja de campo:} \texttt{BMRZ/hojas\_campo/hoja\_campo\_BMRZ.jpg}
+
+\clearpage
+
+\subsection{ANGELLO AGUSTIN MENDOZA BERMELLO}
+
+
+\textbf{Hora de inicio:} 12:45 \quad \textbf{Hora de fin:} 13:10 \quad \textbf{Duración:} 25 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió los puntos de la ficha: definición, arquitectura y comparación entre monolito y microservicios. Faltó el ejemplo aplicado al proyecto que pedía la guía. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó bien qué es un servicio, un microservicio, el API gateway y el descubrimiento de servicios. Varias ideas se quedaron en la definición sin bajarlas a un caso real. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & La demostración la llevó Benites. En su parte se quedó en la explicación teórica, sin ejecutar nada. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron microservicios para sistemas que crecen por módulos y mencionaron el costo de operarlos, pero no lo relacionaron con el proyecto del curso. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Habló claro, respetó el tiempo y las diapositivas se leían bien. Ante la pregunta del público respondió, aunque de forma general. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Las fuentes están en la última diapositiva y las imágenes tienen su crédito. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{320}{4} \times 0{,}1 = 8{,}0
+\]
+
+\textbf{Fortaleza:} La comparación entre monolito y microservicios con el diagrama de arquitectura se entendió bien y ordenó el resto de la exposición.
+
+\textbf{Mejora:} Llevar los conceptos a un ejemplo del proyecto, por ejemplo separar la autenticación y los reportes en servicios distintos y explicar cómo se comunicarían.
+
+\textbf{Hoja de campo:} \texttt{BMRZ/hojas\_campo/hoja\_campo\_BMRZ.jpg}
+
+\clearpage
+
+\subsection{DAYVER YAHIR RIVAS PILOSO}
+
+
+\textbf{Hora de inicio:} 12:45 \quad \textbf{Hora de fin:} 13:10 \quad \textbf{Duración:} 25 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió los puntos de la ficha: definición, arquitectura y comparación entre monolito y microservicios. Faltó el ejemplo aplicado al proyecto que pedía la guía. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó bien qué es un servicio, un microservicio, el API gateway y el descubrimiento de servicios. Varias ideas se quedaron en la definición sin bajarlas a un caso real. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & La demostración la llevó Benites. En su parte se quedó en la explicación teórica, sin ejecutar nada. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron microservicios para sistemas que crecen por módulos y mencionaron el costo de operarlos, pero no lo relacionaron con el proyecto del curso. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Habló claro, respetó el tiempo y las diapositivas se leían bien. Ante la pregunta del público respondió, aunque de forma general. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Las fuentes están en la última diapositiva y las imágenes tienen su crédito. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{320}{4} \times 0{,}1 = 8{,}0
+\]
+
+\textbf{Fortaleza:} La comparación entre monolito y microservicios con el diagrama de arquitectura se entendió bien y ordenó el resto de la exposición.
+
+\textbf{Mejora:} Llevar los conceptos a un ejemplo del proyecto, por ejemplo separar la autenticación y los reportes en servicios distintos y explicar cómo se comunicarían.
+
+\textbf{Hoja de campo:} \texttt{BMRZ/hojas\_campo/hoja\_campo\_BMRZ.jpg}
+
+\clearpage
+
+\section{Equipo PQZ --- RPC, gRPC y RMI}
+
+\textbf{Fecha de la sesión:} 26/11/2026
+
+\subsection{STEVEN FERNANDO POZO CASTILLO}
+
+
+\textbf{Hora de inicio:} 13:15 \quad \textbf{Hora de fin:} 13:48 \quad \textbf{Duración:} 33 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió los tres modelos y la comparación que pedía la guía. Incluyó un ejemplo aplicado al proyecto, aunque con gRPC y no con Java, que es el lenguaje del proyecto del curso. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & En la parte de serialización en RMI lo que decían no coincidía con lo que mostraba la diapositiva. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Se ejecutó un cliente y un servidor gRPC en dos procesos. La comparación entre RPC, gRPC y RMI quedó en una tabla sin ninguna prueba. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron gRPC para la comunicación entre servicios internos con razones válidas, pero la explicación se contradijo con lo que se había dicho antes sobre RMI. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Buena voz y diapositivas ordenadas. El discurso perdió coherencia al pasar de un integrante a otro: uno decía una cosa y el siguiente otra. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Cada diapositiva tiene su fuente y usaron documentación oficial de gRPC y de Java RMI. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{320}{4} \times 0{,}1 = 8{,}0
+\]
+
+\textbf{Fortaleza:} La demostración del cliente y el servidor gRPC en dos procesos funcionó y permitió ver la comunicación en vivo.
+
+\textbf{Mejora:} Ponerse de acuerdo antes de exponer para que lo que dice cada integrante sea coherente con lo de los demás y con las diapositivas, y hacer el ejemplo aplicado con Java, que es el lenguaje del proyecto del curso.
+
+\textbf{Hoja de campo:} \texttt{PQZ/hojas\_campo/hoja\_campo\_PQZ.jpg}
+
+\clearpage
+
+\subsection{LUIS DAVID QUINTERO RICO}
+
+
+\textbf{Hora de inicio:} 13:15 \quad \textbf{Hora de fin:} 13:48 \quad \textbf{Duración:} 33 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió los tres modelos y la comparación que pedía la guía. Incluyó un ejemplo aplicado al proyecto, aunque con gRPC y no con Java, que es el lenguaje del proyecto del curso. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & En la parte de serialización en RMI lo que decían no coincidía con lo que mostraba la diapositiva. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Se ejecutó un cliente y un servidor gRPC en dos procesos. La comparación entre RPC, gRPC y RMI quedó en una tabla sin ninguna prueba. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron gRPC para la comunicación entre servicios internos con razones válidas, pero la explicación se contradijo con lo que se había dicho antes sobre RMI. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Buena voz y diapositivas ordenadas. El discurso perdió coherencia al pasar de un integrante a otro: uno decía una cosa y el siguiente otra. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Cada diapositiva tiene su fuente y usaron documentación oficial de gRPC y de Java RMI. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{320}{4} \times 0{,}1 = 8{,}0
+\]
+
+\textbf{Fortaleza:} La demostración del cliente y el servidor gRPC en dos procesos funcionó y permitió ver la comunicación en vivo.
+
+\textbf{Mejora:} Ponerse de acuerdo antes de exponer para que lo que dice cada integrante sea coherente con lo de los demás y con las diapositivas, y hacer el ejemplo aplicado con Java, que es el lenguaje del proyecto del curso.
+
+\textbf{Hoja de campo:} \texttt{PQZ/hojas\_campo/hoja\_campo\_PQZ.jpg}
+
+\clearpage
+
+\subsection{LEONEL LEONIDAS ZAMBRANO TRIVIÑO}
+
+
+\textbf{Hora de inicio:} 13:15 \quad \textbf{Hora de fin:} 13:48 \quad \textbf{Duración:} 33 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió los tres modelos y la comparación que pedía la guía, pero en su parte no hubo caso práctico. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente los conceptos de su parte. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & No expuso caso práctico; su parte fue solo teórica. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron gRPC para la comunicación entre servicios internos con razones válidas, pero la explicación se contradijo con lo que se había dicho antes sobre RMI. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & El discurso perdió coherencia al pasar de un integrante a otro: uno decía una cosa y el siguiente otra. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Cada diapositiva tiene su fuente y usaron documentación oficial de gRPC y de Java RMI. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Explicó con claridad los conceptos de su parte.
+
+\textbf{Mejora:} Exponer un caso práctico, por ejemplo ejecutar un cliente y un servidor gRPC, y ponerse de acuerdo con el equipo para que el discurso sea coherente.
+
+\textbf{Hoja de campo:} \texttt{PQZ/hojas\_campo/hoja\_campo\_PQZ.jpg}
+
+\clearpage
+
+\subsection{JORDAN JOSUE LOOR SUAREZ}
+
+
+\textbf{Hora de inicio:} 13:15 \quad \textbf{Hora de fin:} 13:48 \quad \textbf{Duración:} 33 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrió los tres modelos y la comparación que pedía la guía. Incluyó un ejemplo aplicado al proyecto, aunque con gRPC y no con Java, que es el lenguaje del proyecto del curso. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & En la parte de serialización en RMI lo que decían no coincidía con lo que mostraba la diapositiva. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Se ejecutó un cliente y un servidor gRPC en dos procesos. La comparación entre RPC, gRPC y RMI quedó en una tabla sin ninguna prueba. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Recomendaron gRPC para la comunicación entre servicios internos con razones válidas, pero la explicación se contradijo con lo que se había dicho antes sobre RMI. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 3 & Buena voz y diapositivas ordenadas. El discurso perdió coherencia al pasar de un integrante a otro: uno decía una cosa y el siguiente otra. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Cada diapositiva tiene su fuente y usaron documentación oficial de gRPC y de Java RMI. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{320}{4} \times 0{,}1 = 8{,}0
+\]
+
+\textbf{Fortaleza:} La demostración del cliente y el servidor gRPC en dos procesos funcionó y permitió ver la comunicación en vivo.
+
+\textbf{Mejora:} Ponerse de acuerdo antes de exponer para que lo que dice cada integrante sea coherente con lo de los demás y con las diapositivas, y hacer el ejemplo aplicado con Java, que es el lenguaje del proyecto del curso.
+
+\textbf{Hoja de campo:} \texttt{PQZ/hojas\_campo/loor\_jordan.jpg}
+
+\clearpage
+
+\section{Equipo ACMM --- Cloud computing}
+
+\textbf{Fecha de la sesión:} 03/12/2026
+
+\subsection{Apunte}
+
+\textbf{Subtema:} Historia y conceptos de cloud computing
+
+\textbf{Hora de inicio:} 12:37 \quad \textbf{Hora de fin:} 13:00 \quad \textbf{Duración:} 23 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió su parte de la guía (historia y conceptos de cloud computing) y presentó una demostración. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente la historia y los conceptos de la ficha, sin errores. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 4 & Demostró el sistema de registro de eventos culturales (módulo de inscripción del proyecto) con 3 procesos. Mostró un caso de fallo: tumbó las réplicas y no se perdieron datos. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Aplicó la demostración al proyecto del curso, pero no la comparó con otra alternativa usando criterios medibles. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 4 & Cumplió los cinco indicadores: expuso sin leer, respetó el tiempo, respondió con precisión, las diapositivas se leían bien y todo el equipo expuso. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 4 + 20 \cdot 3 + 25 \cdot 4 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{360}{4} \times 0{,}1 = 9{,}0
+\]
+
+\textbf{Fortaleza:} Demostración aplicada al proyecto con 3 procesos y un caso de fallo en el que no se perdieron datos.
+
+\textbf{Mejora:} Comparar la solución con otra alternativa usando criterios medibles.
+
+\textbf{Hoja de campo:} \texttt{ACMM/hojas\_campo/apunte.jpeg}
+
+\clearpage
+
+\subsection{Cedeño}
+
+\textbf{Subtema:} Transparencia de acceso y ubicación
+
+\textbf{Hora de inicio:} 13:00 \quad \textbf{Hora de fin:} 13:12 \quad \textbf{Duración:} 12 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió el subtema de transparencia de acceso y ubicación, pero faltó la parte práctica. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente los conceptos de la ficha. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & No hubo parte práctica, solo explicación teórica. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Relacionó los conceptos con el tema del equipo, pero no presentó una comparación con criterios medibles. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Habló muy rápido y costaba seguirle. Expuso sin leer y las diapositivas se leían bien. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Los conceptos de acceso y ubicación quedaron bien explicados.
+
+\textbf{Mejora:} Hablar más despacio y agregar una parte práctica.
+
+\textbf{Hoja de campo:} \texttt{ACMM/hojas\_campo/cedeno.jpeg}
+
+\clearpage
+
+\subsection{Mendoza}
+
+\textbf{Subtema:} Teorema CAP
+
+\textbf{Hora de inicio:} 13:02 \quad \textbf{Hora de fin:} 13:12 \quad \textbf{Duración:} 10 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 2 & Explicó el teorema CAP, pero no presentó la parte práctica que pide la guía. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó correctamente los conceptos del teorema CAP. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & No hubo demostración. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 2 & Dio la comparativa entre las propiedades del teorema, pero sin caso concreto ni recomendación. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 4 & Cumplió los cinco indicadores: expuso sin leer, respetó el tiempo, respondió con precisión, las diapositivas se leían bien y todo el equipo expuso. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 2 + 20 \cdot 3 + 15 \cdot 2 + 20 \cdot 2 + 25 \cdot 4 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Explicó bien el teorema CAP y dio la comparativa.
+
+\textbf{Mejora:} Agregar la parte práctica, por ejemplo simular una partición de red.
+
+\textbf{Hoja de campo:} \texttt{ACMM/hojas\_campo/mendoza.jpeg}
+
+\clearpage
+
+\subsection{Muñoz}
+
+\textbf{Subtema:} Detección y recuperación de fallos
+
+\textbf{Hora de inicio:} 13:05 \quad \textbf{Hora de fin:} 13:12 \quad \textbf{Duración:} 7 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 2 & Explicó detección y recuperación de fallos, pero sin la parte práctica que pide la guía. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó correctamente los conceptos de la ficha. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & No hubo demostración, aunque el subtema se prestaba para mostrar un nodo caído. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 2 & No presentó comparación con alternativas ni una recomendación. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 4 & Cumplió los cinco indicadores: expuso sin leer, respetó el tiempo, respondió con precisión, las diapositivas se leían bien y todo el equipo expuso. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 2 + 20 \cdot 3 + 15 \cdot 2 + 20 \cdot 2 + 25 \cdot 4 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Los conceptos de detección y recuperación de fallos quedaron bien explicados.
+
+\textbf{Mejora:} Agregar la parte práctica, por ejemplo mostrar cómo se detecta y se recupera un nodo caído.
+
+\textbf{Hoja de campo:} \texttt{ACMM/hojas\_campo/munoz.jpeg}
+
+\clearpage
+
+\section{Equipo SLZ --- Computación paralela}
+
+\textbf{Fecha de la sesión:} 03/12/2026
+
+\subsection{Loor Stefanny}
+
+\textbf{Subtema:} PACELC (consistencia frente a latencia)
+
+\textbf{Hora de inicio:} 13:26 \quad \textbf{Hora de fin:} 13:54 \quad \textbf{Duración:} 28 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió PACELC y presentó una demostración. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente los conceptos de la ficha, sin errores. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 4 & Demostró un monitor de análisis de asistencia que usa paralelismo. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Comparó qué pasa cuando hay partición y cuando no, formas de procesar un pedido, comunicación síncrona y asíncrona, hilos, concurrencia y paralelismo. Faltaron criterios medibles. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 4 & Cumplió los cinco indicadores: expuso sin leer, respetó el tiempo, respondió con precisión, las diapositivas se leían bien y todo el equipo expuso. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 4 + 20 \cdot 3 + 25 \cdot 4 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{360}{4} \times 0{,}1 = 9{,}0
+\]
+
+\textbf{Fortaleza:} La demostración del monitor de asistencia y la comparación de PACELC con y sin partición.
+
+\textbf{Mejora:} Agregar criterios medibles a la comparación.
+
+\textbf{Hoja de campo:} \texttt{SLZ/hojas\_campo/loor.jpeg}
+
+\clearpage
+
+\subsection{Sanchez}
+
+\textbf{Subtema:} Computación paralela
+
+\textbf{Hora de inicio:} 13:14 y 14:00 \quad \textbf{Hora de fin:} 13:26 y 14:25 \quad \textbf{Duración:} 37 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió computación paralela e incluyó parte práctica, pero no la aplicó al proyecto fin de curso. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicó correctamente los conceptos de la ficha. Tuvo un error de pronunciación a las 13:20. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 4 & Ejecutó un ejemplo secuencial frente a uno paralelo, con comparativa, usando RabbitMQ. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 2 & Comparó teorema CAP, concurrencia y paralelismo y cómo se reparte el trabajo, pero no lo llevó al proyecto fin de curso. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Expuso sin leer y las diapositivas se leían bien, pero no respetó el tiempo y la respuesta no fue precisa. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 3 + 15 \cdot 4 + 20 \cdot 2 + 25 \cdot 2 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} El ejemplo práctico secuencial frente a paralelo con RabbitMQ.
+
+\textbf{Mejora:} Aplicar la demostración al proyecto fin de curso.
+
+\textbf{Hoja de campo:} \texttt{SLZ/hojas\_campo/sanchez.jpeg}
+
+\clearpage
+
+\subsection{Zambrano}
+
+\textbf{Subtema:} Riesgos de concurrencia
+
+\textbf{Hora de inicio:} 13:55 \quad \textbf{Hora de fin:} 14:12 \quad \textbf{Duración:} 17 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrió riesgos de concurrencia, pero sin parte práctica ejecutada. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 4 & Explicó correctamente los conceptos de la ficha. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & Explicó qué pasa cuando los nodos no se unen, pero no ejecutó nada. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Comparó RabbitMQ con Kafka como mecanismo, sin criterios medibles. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Expuso sin leer. No cumplió los demás indicadores. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Las fuentes estaban visibles en las diapositivas. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 4 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0{,}1 = 7{,}0
+\]
+
+\textbf{Fortaleza:} Expuso sin leer y comparó RabbitMQ con Kafka.
+
+\textbf{Mejora:} Agregar la parte práctica, por ejemplo ejecutar el caso de fallo de los nodos.
+
+\textbf{Hoja de campo:} \texttt{SLZ/hojas\_campo/zambrano.jpeg}
+
+\clearpage
+
+\section*{Declaración de uso de inteligencia artificial}
+\addcontentsline{toc}{section}{Declaración de uso de inteligencia artificial}
+
+Usé inteligencia artificial para transcribir lo que anoté a mano de las observaciones por integrante.
+
+\end{document}
